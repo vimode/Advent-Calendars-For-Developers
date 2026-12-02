@@ -841,4 +841,13 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>25th Dec</td>
 			<td>--</td>
 		</tr>
+		<tr>
+			<td>
+				<a href="https://advent-engine.com/">Advent Engine</a>
+			</td>
+			<td>Interactive 3D advent calendar of Charles Babbage's Difference Engine No. 2 in the browser. Opens one drawer a day across 24 days (782 parts) to build a working mechanical calculator you can crank.</td>
+			<td>1st Dec</td>
+			<td>24th Dec</td>
+			<td>--</td>
+		</tr>
 		</table>
