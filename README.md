@@ -1,4 +1,4 @@
-# 📅 Advent Calendars for Developers - 2025 💻
+# 📅 Advent Calendars for Developers - 2026 💻
 
 A curated list of Advent calendars to help you become a better developer.
 
@@ -23,13 +23,14 @@ Feel free to submit a pull request to add additional Advent calendars that would
   </thead>
   <tbody>
     <tr>
-      <td><a href="https://adventofcode.com/2025">Advent of Code</a></td>
+      <td><a href="https://adventofcode.com/2026">Advent of Code</a></td>
       <td>Programming Puzzles for various skill sets and skill levels that can be solved in any programming language you like.</td>
       <td>1st Dec</td>
       <td>12th Dec</td>
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://adventofcode.com/2025">2025</a>
 					<a href="https://adventofcode.com/2024">2024</a>
 					<a href="https://adventofcode.com/2023">2023</a>
 					<a href="https://adventofcode.com/2022">2022</a> 
@@ -44,30 +45,31 @@ Feel free to submit a pull request to add additional Advent calendars that would
 	  	</td>
     </tr>
     <tr>
-      <td><a href="https://adventcalendar.dev/en">2025 Advent Programming Challenges Calendar</a></td>
-      <td>Solve a new programming challenge every day until Christmas.</td>
+      <td><a href="https://adventcalendar.dev/en">Polar Post Advent Calendar 2026</a></td>
+      <td>24 letters, 24 coding challenges. Help Kiko and the Trastos deliver the mail before Christmas.</td>
       <td>1st Dec</td>
       <td>25th Dec</td>
       <td>
         <details>
           <summary>Previous years</summary>
+		  <a href="https://2025.adventcalendar.dev/">2025</a>
           <a href="https://2024.adventcalendar.dev/">2024</a>
         </details>        
       </td>
     </tr>
 	  <tr>
-      <td><a href="https://blog.jetbrains.com/kotlin/2025/11/advent-of-code-in-kotlin-2025/">Advent of Code 2025 with Kotlin</a></td>
+      <td><a href="https://blog.jetbrains.com/kotlin/2026/11/advent-of-code-2026-in-kotlin/">Advent of Code 2026 with Kotlin</a></td>
       <td>Solve Advent of Code challenges using Kotlin and win prizes.</td>
       <td>1st Dec</td>
       <td>12th Dec</td>
       <td>
         <details>
           <summary>Previous years</summary>
-          <a href="https://kotlinlang.org/docs/advent-of-code.html">2020-2024</a>
+          <a href="https://kotlinlang.org/docs/advent-of-code.html">2020-2025</a>
         </details>        
       </td>
     </tr>
-		<tr>
+		<!-- <tr>
       <td><a href="https://blog.jetbrains.com/rust/2025/11/28/solving-advent-of-code-in-rust-with-just-enough-ai/">Advent of Code 2025 in Rust</a></td>
       <td>Solve Advent of Code challenges using Rust and win prizes.</td>
       <td>1st Dec</td>
@@ -78,23 +80,24 @@ Feel free to submit a pull request to add additional Advent calendars that would
           <a href="https://blog.jetbrains.com/rust/2024/11/29/solve-advent-of-code-2024-puzzles-in-rust-and-win-prizes/">2024</a>
         </details>        
       </td>
-    </tr>
+    </tr> -->
     <tr>
 	<tr>
-      <td><a href="https://sadservers.com/advent">Advent of SysAdmin 2025</a></td>
+      <td><a href="https://sadservers.com/advent">Advent of SysAdmin 2026</a></td>
       <td>The Advent of Sysadmin is a 12-day Advent calendar of Linux and DevOps challenges of different difficulties</td>
       <td>1st Dec</td>
       <td>12th Dec</td>
       <td>-</td>
     </tr>
 	<tr>
-      <td><a href="https://www.technolution.com/career/advent-of-code-2025/">Advent of Puzzles</a></td>
+      <td><a href="https://www.technolution.com/career/advent-of-code-2026/">Advent of Puzzles</a></td>
       <td>Solve puzzles to reach the next puzzle.</td>
       <td>1st Dec</td>
       <td>25th Dec</td>
       <td>
         <details>
           <summary>Previous years</summary>
+          <a href="https://www.technolution.com/career/advent-of-code-2025/">2025</a>
           <a href="https://www.technolution.com/career/advent-of-code-2024/">2024</a>
         </details>        
       </td>
@@ -107,7 +110,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>25th Dec</td>
       <td>-</td>
     </tr>
-    <tr>
+    <!-- <tr>
       <td><a href="https://www.adacore.com/blog/announcing-advent-of-ada-spark-2025-coding-for-a-cause">Advent of Ada/SPARK 2025</a></td>
       <td>Solve Advent of Code using the Ada programming language, AdaCore will donate $10 to the Ada Developers Academy, AdaCore will donate $20 if the solution is implemented in SPARK with at least proof of absence of run-time errors up to a total of $5,000</td>
       <td>1st Dec</td>
@@ -118,7 +121,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 				<a href="https://blog.adacore.com/announcing-advent-of-ada-2024-coding-for-a-cause">2024</a>	
 			</details>
 			</td>
-    </tr>
+    </tr> -->
 		<!-- <tr>
 			<td><a href="https://adventofcss.com/">Advent of CSS</a></td>
 			<td>24 CSS Challenges, each challenge includes a Figma file, a style guide, a brief and steps to get you started.</td>
@@ -146,7 +149,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 					<a href="https://2021.adevntofjs.com/">2021</a> 
 				</details>
 			</td>
-		</tr> -->
+		</tr> 
 		<tr>
 			<td>
 				<a href="https://adventjs.dev/">AdventJS</a>
@@ -157,13 +160,14 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://2025.adventjs.dev/">2025</a>
 					<a href="https://2024.adventjs.dev/">2024</a>
 					<a href="https://2023.adventjs.dev/">2023</a>
 					<a href="https://2022.adventjs.dev/">2022</a> 
 					<a href="https://2021.adventjs.dev/">2021</a> 
 				</details>
 			</td>
-		</tr>
+		</tr> 
 		<tr>
 			<td>
 				<a href="https://www.interviewmaster.ai/advent">SQL Advent Calendar 2025</a>
@@ -173,7 +177,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>24th Dec</td>
 			<td>-</td>
 		</tr>
-		<!-- <tr>
+		 <tr>
 			<td>
 				<a href="https://adventofsql.com/">Advent of SQL</a>
 			</td>
@@ -210,14 +214,15 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>-</td>
 		</tr> -->
     <tr>
-			<td><a href="https://github.com/advent-of-craft/2025">Advent of Craft</a></td>
-			<td>This edition reuses the 2023/2024 challenges as memories, adds new Key Activations, and focuses on reflection, experimentation and community discussions.</td>
+			<td><a href="https://www.adventofcraft.com/">Advent of Craft</a></td>
+			<td>One challenge a day. You’ll read unfamiliar code, protect changes with tests, simplify systems, and examine their resource use.</td>
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>
         <details>
           <summary>Previous years</summary>
-					<a href="https://github.com/advent-of-craft/2024">2024</a>
+				<a href="https://github.com/advent-of-craft/2025">2025</a>
+				<a href="https://github.com/advent-of-craft/2024">2024</a>
 		    	<a href="https://github.com/advent-of-craft/2023">2023</a>
         </details>
       </td>
@@ -230,20 +235,21 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>
         <details>
           <summary>Previous years</summary>
-	          <a href="https://www.mathekalender.de/wp/calendar/challenge-archive/">2004-2023</a>
+	          <a href="https://www.mathekalender.de/wp/calendar/challenge-archive/">2004-2025</a>
         </details>
       </td>
 		</tr>
 		<tr>
-			<td><a href="https://tryhackme.com/adventofcyber25">Advent of Cyber 2025</a></td>
+			<td><a href="https://tryhackme.com/adventofcyber26">Advent of Cyber 2026</a></td>
 			<td>Tackle interactive tasks across various areas of cybersecurity from hacking actual machines to defending digital realms. Prizes and certificates on completion.</td>
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>
         <details>
           <summary>Previous years</summary>
-				  <a href="https://tryhackme.com/r/room/adventofcyber2024">2024</a>
-	  	  	<a href="https://tryhackme.com/r/room/adventofcyber2023">2023</a>
+		  <a href="https://tryhackme.com/r/room/adventofcyber2025">2025</a>
+		  <a href="https://tryhackme.com/r/room/adventofcyber2024">2024</a>
+		<a href="https://tryhackme.com/r/room/adventofcyber2023">2023</a>
           <a href="https://tryhackme.com/room/adventofcyber4">2022</a>
           <a href="https://tryhackme.com/room/adventofcyber3">2021</a>
           <a href="https://tryhackme.com/room/adventofcyber2">2020</a>
@@ -252,18 +258,18 @@ Feel free to submit a pull request to add additional Advent calendars that would
       </td>
 		</tr>
 		<tr>
-			<td><a href="https://www.sans.org/cyber-ranges/holiday-hack-challenge">SANS Holiday Hack Challenge 2025</a></td>
+			<td><a href="https://www.sans.org/cyber-ranges/holiday-hack-challenge">SANS Holiday Hack Challenge 2026</a></td>
 			<td>High‑quality, hands‑on cybersecurity challenges for all skill levels. Play to learn, practice, and compete for exciting prizes.</td>
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>
         <details>
           <summary>Previous years</summary>
-					<a href="https://www.holidayhackchallenge.com/past-challenges/">2011-2024</a>				  
+					<a href="https://www.holidayhackchallenge.com/past-challenges/">2011-2025</a>				  
         </details>
       </td>
 		</tr>
-		<tr>
+		<!-- <tr>
 			<td><a href="https://www.debugdecember.com/intro/2025">Debug December</a></td>
 			<td>A series of 24 coding challenges where you solve bugs! One challenge unlocks each day. 5 raffles to win swag and a chance to win a PlayStation 5.</td>
 			<td>1st Dec</td>
@@ -281,7 +287,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>--</td>
-		</tr>
+		</tr> -->
 		<tr>
 			<td><a href="https://challenge.bellingcat.com/">bell¿ngcat Open Source Challenge</a></td>
 			<td>Test your open source research skills with these challenges.</td>
@@ -290,13 +296,14 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>--</td>
 		</tr>
 		<tr>
-			<td><a href="https://theweeklychallenge.org/blog/advent-calendar-2025/">Weekly Challenge Advent Calendar 2025</a></td>
+			<td><a href="https://theweeklychallenge.org/blog/advent-calendar-2026/">Weekly Challenge Advent Calendar 2026</a></td>
 			<td>Daily coding challenges from the archive of weeklychallenges.</td>
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>
         <details>
           <summary>Previous years</summary>
+				  <a href="https://theweeklychallenge.org/blog/advent-calendar-2025">2025</a>
 				  <a href="https://theweeklychallenge.org/blog/advent-calendar-2024">2024</a>
 				  <a href="https://theweeklychallenge.org/blog/advent-calendar-2023">2023</a>
 				  <a href="https://theweeklychallenge.org/blog/advent-calendar-2022">2022</a>
@@ -312,7 +319,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>1st Dec</td>
 			<td>31st Dec</td>
 			<td>-</td>
-		</tr> -->
+		</tr> 
        <tr>
 			<td><a href="https://github.com/fermyon/advent-of-spin">Fermyon Advent of Spin</a></td>
 			<td>Write and deploy Spin applications every week. Spin is an open-source framework for building and running serverless applications powered by WebAssembly</td>
@@ -326,7 +333,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
           <a href="https://github.com/fermyon/advent-of-spin/tree/main/2022">2022</a>
         </details>
       </td>
-		</tr>
+		</tr> -->
 		<tr>
 			<td>
 				<a href="https://julekalender.knowit.no/">Kodekalender</a>
