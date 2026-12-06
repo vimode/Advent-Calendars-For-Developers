@@ -432,7 +432,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
 		<tr>
       <td>
-	  		<a href="https://festivetechcalendar.com/">Festive Tech Calendar 2025</a>
+	  		<a href="https://festivetechcalendar.com/">Festive Tech Calendar 2026</a>
 	  	</td>
       <td>Learn various new technologies everyday with videos from the community.</td>
       <td>1st Dec</td>
@@ -441,7 +441,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
 		<tr>
       <td>
-	  		<a href="https://www.bekk.christmas/post/2025">BekkChristmas</a>
+	  		<a href="https://www.bekk.christmas/post/2026">BekkChristmas</a>
 	  	</td>
       <td>Learn from the over 100 articles from Bekk engineers, designers, strategists, product owners and team leads.</td>
       <td>1st Dec</td>
@@ -449,6 +449,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://www.bekk.christmas/post/2025">2025</a> 
 					<a href="https://www.bekk.christmas/post/2024">2024</a> 
 					<a href="https://www.bekk.christmas/post/2023">2023</a> 
 					<a href="https://www.bekk.christmas/post/2022">2022</a> 
@@ -470,6 +471,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://www.24joursdeweb.fr/2025">2025</a> 
 					<a href="https://www.24joursdeweb.fr/2024">2024</a> 
 					<a href="https://www.24joursdeweb.fr/2023">2023</a> 
 					<a href="https://www.24joursdeweb.fr/2022">2022</a> 
@@ -488,7 +490,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>		
 		<tr>
       <td>
-	  		<a href="https://calendar.perfplanet.com/2025">PerfPlanet</a>
+	  		<a href="https://calendar.perfplanet.com/2026">PerfPlanet</a>
 	  	</td>
       <td>Articles related to web performance and speed.</td>
       <td>1st Dec</td>
@@ -496,6 +498,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://calendar.perfplanet.com/2025/">2025</a> 
 					<a href="https://calendar.perfplanet.com/2024/">2024</a> 
 					<a href="https://calendar.perfplanet.com/2023/">2023</a> 
 					<a href="https://calendar.perfplanet.com/2022/">2022</a> 
@@ -517,7 +520,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
 				<tr>
       <td>
-	  		<a href="https://perladvent.org/2025">Perl Advent Calendar</a>
+	  		<a href="https://perladvent.org/2026">Perl Advent Calendar</a>
 	  	</td>
       <td>Explore a new Perl module each day for the twenty-four days of advent, and an extra module on Christmas day</td>
       <td>1st Dec</td>
@@ -525,6 +528,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://perladvent.org/2025">2025</a> 
 					<a href="https://perladvent.org/2024">2024</a> 
 					<a href="https://perladvent.org/2023">2023</a> 
 					<a href="https://perladvent.org/2022">2022</a> 
@@ -555,7 +559,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
 		<tr>
       <td>
-	  		<a href="https://csadvent.christmas/">C# Advent Calendar 2025</a>
+	  		<a href="https://csadvent.christmas/">C# Advent Calendar 2026</a>
 	  	</td>
       <td>Two new C# blog posts every day.</td>
       <td>1st Dec</td>
@@ -563,6 +567,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://csadvent.christmas/archive/2025">2025</a> 
 					<a href="https://csadvent.christmas/archive/2024">2024</a> 
 					<a href="https://csadvent.christmas/archive/2023">2023</a> 
 					<a href="https://csadvent.christmas/archive/2022">2022</a> 
@@ -574,7 +579,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 				</details>
 	  	</td>
     </tr>
-		<tr>
+		<!-- <tr>
       <td>
 	  		<a href="https://advent.sveltesociety.dev/2025">Advent of Svelte 2025</a>
 	  	</td>
@@ -598,10 +603,10 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>25th Dec</td>
       <td>--</td>
 	  	</td>
-    </tr>
+    </tr> -->
 		<tr>
       <td>
-	  		<a href="https://cssadventcalendar.dev/">CSS Advent Calendar 2025</a>
+	  		<a href="https://cssadventcalendar.dev/">CSS Advent Calendar 2026</a>
 	  	</td>
       <td>Highlighting a new CSS feature or property</td>
       <td>1st Dec</td>
@@ -611,7 +616,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
 	<tr>
       <td>
-	  		<a href="https://sergeytihon.com/2025/11/03/f-advent-calendar-in-english-2025/">F# Advent Calendar 2025</a>
+	  		<a href="https://sergeytihon.com/2026/11/03/f-advent-calendar-in-english-2026/">F# Advent Calendar 2026</a>
 	  	</td>
       <td>Daily blog posts related to F# stories, experiences and their unbridled passion for F#.</td>
       <td>1st Dec</td>
@@ -619,6 +624,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://sergeytihon.com/2025/10/26/f-advent-calendar-in-english-2025/">2025</a> 
 					<a href="https://sergeytihon.com/2024/10/26/f-advent-calendar-in-english-2024/">2024</a> 
 					<a href="https://sergeytihon.com/2023/10/28/f-advent-calendar-in-english-2023/">2023</a> 
 					<a href="https://sergeytihon.com/2022/10/28/f-advent-calendar-in-english-2022/">2022</a> 
@@ -635,7 +641,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
 		<tr>
       <td>
-	  		<a href="https://www.javaadvent.com/calendar/">JVM Programming Advent Calendar 2025</a>
+	  		<a href="https://www.javaadvent.com/calendar/">JVM Programming Advent Calendar 2026</a>
 	  	</td>
       <td>Daily blog posts covering various JVM-related topics.</td>
       <td>1st Dec</td>
@@ -643,13 +649,13 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
-					<a href="https://www.javaadvent.com/archive">2012-2024</a>
+					<a href="https://www.javaadvent.com/archive">2012-2025</a>
 				</details>
 	  	</td>
     </tr>
     <tr>
       <td>
-	  		<a href="https://raku-advent.blog/2025/12">Raku(Perl 6) Advent Calendar 2025</a>
+	  		<a href="https://raku-advent.blog/2026/12">Raku(Perl 6) Advent Calendar 2026</a>
 	  	</td>
       <td>One article on Raku per day, until Christmas.</td>
       <td>1st Dec</td>
@@ -657,6 +663,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://raku-advent.blog/2025/12/">2025</a>
 					<a href="https://raku-advent.blog/2024/12/">2024</a>
 					<a href="https://raku-advent.blog/2023/12/">2023</a>
 					<a href="https://raku-advent.blog/2022/12/">2022</a>
@@ -678,7 +685,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr> -->
     <tr>
       <td>
-	  		<a href="https://adventar.org/calendars/11364">Accessibility Advent Calendar 2025</a>
+	  		<a href=""https://adventar.org/calendars/12782">Accessibility Advent Calendar 2026</a>
 	  	</td>
       <td>A Japanese advent calendar for various accessibility, including web accessibility.</td>
       <td>1st Dec</td>
@@ -686,13 +693,13 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
       <details>
         <summary>Previous years</summary>
-        <a href="https://adventar.org/calendars/9957">2013-2024</a>
+        <a href="https://adventar.org/calendars/11364">2013-2025</a>
       </details>
 	  	</td>
     </tr>
     <tr>
       <td>
-	  		<a href="https://forum.selfhtml.org/advent/2025">SelfHTML Advent Calendar 2025</a>
+	  		<a href="https://forum.selfhtml.org/advent/2026">SelfHTML Advent Calendar 2026</a>
 	  	</td>
       <td>Tips and Tricks for Web, submitted and curated by the community members.</td>
       <td>1st Dec</td>
@@ -700,6 +707,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
       <details>
         <summary>Previous years</summary>
+        <a href="https://forum.selfhtml.org/advent/2025">2025</a>
         <a href="https://forum.selfhtml.org/advent/2024">2024</a>
         <a href="https://forum.selfhtml.org/advent/2023">2023</a>
         <a href="https://forum.selfhtml.org/advent/2022">2022</a>
@@ -711,7 +719,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr>
     <tr>
       <td>
-	  		<a href="https://24days.in/umbraco-cms/2025/">24 Days in Umbraco</a>
+	  		<a href="https://24days.in/umbraco-cms/2026/">24 Days in Umbraco</a>
 	  	</td>
       <td>Articles dedicated to Umbraco CMS</td>
       <td>1st Dec</td>
@@ -719,7 +727,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
       <details>
         <summary>Previous years</summary>
-        <a href="https://24days.in/umbraco-cms/">2012-2024</a>
+        <a href="https://24days.in/umbraco-cms/">2012-2025</a>
       </details>
 	  	</td>
     </tr>
@@ -744,7 +752,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr> -->
     <tr>
       <td>
-	  		<a href="https://indieweb.org/2025-12-indieweb-gift-calendar">2025 IndieWeb Gift Calendar</a>
+	  		<a href="https://indieweb.org/2026-12-indieweb-gift-calendar">2026 IndieWeb Gift Calendar</a>
 	  	</td>
       <td>Tips and Articles to improve IndieWeb Experience</td>
       <td>1st Dec</td>
@@ -752,6 +760,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 	  <details>
         <summary>Previous years</summary>
+        <a href="https://indieweb.org/2025-12-indieweb-gift-calendar">2025</a>
         <a href="https://indieweb.org/2024-12-indieweb-gift-calendar">2024</a>
         <a href="https://indieweb.org/2023-12-indieweb-gift-calendar">2023</a>
         <a href="https://indieweb.org/2022-12-indieweb-gift-calendar">2022</a>
@@ -763,7 +772,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       </details>
 	  </td>
     </tr>
-		<tr>
+		<!-- <tr>
 			<td>
 				<a href="https://www.manuelsanchezdev.com/advent-2025">Advent of A11Y</a>
 			</td>
@@ -771,10 +780,10 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>1st Dec</td>
 			<td>25th Dec</td>
 			<td>--</td>
-		</tr>
+		</tr> -->
 	  <tr>
       <td>
-	  		<a href="https://www.freelock.com/advent/2025">Advent 2025 - 24 days of accessibility</a>
+	  		<a href="https://www.freelock.com/advent/2026">Advent 2026 - 24 days of accessibility</a>
 	  	</td>
       <td>Learn about Web Content Accessibility Guidelines (WCAG) accessibility standards each day.</td>
       <td>1st Dec</td>
@@ -782,11 +791,12 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://www.freelock.com/advent/2025">2025</a>
 					<a href="https://www.freelock.com/advent/2024">2024</a>
 				</details>
 			</td>
     </tr>
-		<tr>
+		<!-- <tr>
 			<td>
 				<a href="https://xania.org/202511/advent-of-compiler-optimisation">Advent of Compiler Optimisations 2025</a>
 			</td>
@@ -794,10 +804,10 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>1st Dec</td>
 			<td>25th Dec</td>
 			<td>--</td>
-		</tr>
+		</tr> -->
 		<tr>
 			<td>
-				<a href="https://advent-of-ai-security.com/">Advent of AI Security 2025</a>
+				<a href="https://advent-of-ai-security.com/">Advent of AI Security 2026</a>
 			</td>
 			<td>Learn about OWSAP top 10 risks, vulnerabilities and mitigations for developing and securing generative AI and LLM applications.</td>
 			<td>1st Dec</td>
@@ -815,14 +825,15 @@ Feel free to submit a pull request to add additional Advent calendars that would
 		</tr>
 		<tr>
 			<td>
-				<a href="https://lostcarpark.com/advent-calendar-2025">2025 Drupal Advent Calendar</a>
+				<a href="https://lostcarpark.com/advent-calendar-2026">2026 Drupal Advent Calendar</a>
 			</td>
-			<td>Everyday watch one of the best Drupal talks of 2025.</td>
+			<td>Everyday watch one of the best Drupal talks of 2026.</td>
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://lostcarpark.com/advent-calendar-2025">2025</a>
 					<a href="https://lostcarpark.com/advent-calendar-2024">2024</a>
 					<a href="https://lostcarpark.com/advent-calendar-2023">2023</a>
 					<a href="https://lostcarpark.com/advent-calendar-2022">2022</a>						
@@ -831,14 +842,15 @@ Feel free to submit a pull request to add additional Advent calendars that would
 		</tr>
 		<tr>
 			<td>
-				<a href="https://www.cakedc.com/advent-calendar/2025">CakeDC Advent Calendar</a>
+				<a href="https://www.cakedc.com/advent-calendar/2026">CakeDC Advent Calendar</a>
 			</td>
-			<td>A new CakePHP related article everyday covering security, upgrades, intergrations, scaling and more.</td>
+			<td>A new CakePHP related article everyday covering security, upgrades, integrations, scaling and more.</td>
 			<td>1st Dec</td>
 			<td>24th Dec</td>
 			<td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://www.cakedc.com/advent-calendar/2025">2025</a>				
 					<a href="https://www.cakedc.com/advent-calendar/2024">2024</a>				
 				</details>
 			</td>
@@ -846,7 +858,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 		</tr>
 		<tr>
 			<td>
-				<a href="https://scalacenter.github.io/scala-advent-of-code/2025/">Scala Advent of Code 2025</a>
+				<a href="https://scalacenter.github.io/scala-advent-of-code/2026/">Scala Advent of Code 2026</a>
 			</td>
 			<td>Learn Scala 3 by tackling solving Advent of Code, daily tutorials for each puzzle while introducing a Scala feature.</td>
 			<td>1st Dec</td>
@@ -854,6 +866,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>
 				<details>
 					<summary>Previous years</summary>
+					<a href="https://scalacenter.github.io/scala-advent-of-code/2025/">2025</a>				
 					<a href="https://scalacenter.github.io/scala-advent-of-code/2024/">2024</a>				
 					<a href="https://scalacenter.github.io/scala-advent-of-code/2023/">2023</a>				
 					<a href="https://scalacenter.github.io/scala-advent-of-code/2022/">2022</a>				
@@ -885,5 +898,14 @@ Feel free to submit a pull request to add additional Advent calendars that would
 					<a href="https://www.24a11y.com/category/2017/">2017</a>				
 				</details>
 			</td>
+		</tr>
+<tr>
+			<td>
+				<a href="https://www.makethingsaccessible.com/adventcalendars/2026/">Accessibility advent calendar 2026</a>
+			</td>
+			<td> 24 links sharing a digital accessibility resource.</td>
+			<td>1st Dec</td>
+			<td>24th Dec</td>
+			<td> --- </td>
 		</tr>
 		</table>
