@@ -188,17 +188,6 @@ Feel free to submit a pull request to add additional Advent calendars that would
 				-
 			</td>
 		</tr>
-		<tr>
-			<td>
-				<a href="https://www.rustfinity.com/advent-of-rust">Advent of Rust</a>
-			</td>
-   		<td>Learn and Practice Rust by solving daily challenges.</td>
-			<td>1st Dec</td>
-			<td>24th Dec</td>
-			<td>
-				-
-			</td>
-		</tr>
     <tr>
 			<td><a href="https://scrimba.com/javascriptmas">Javascriptmas</a></td>
 			<td>24 JavaScript Challenges, submit your solution and/or share it on social media to enter a draw to win a Macbook, Scrimba & MDN merch, lifetime access to Scrimba and more.</td>
@@ -213,6 +202,29 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>24th Dec</td>
 			<td>-</td>
 		</tr> -->
+	  <tr>
+			<td>
+				<a href="https://www.rustfinity.com/advent-of-rust">Advent of Rust</a>
+			</td>
+   		<td>Learn and Practice Rust by solving daily challenges.</td>
+			<td>1st Dec</td>
+			<td>24th Dec</td>
+			<td>
+		<details>
+          <summary>Previous years</summary>
+				<a href="https://www.rustfinity.com/advent-of-rust/2024">2024</a>
+        </details>
+			</td>
+		</tr>
+	  <tr>
+			<td>
+				<a href="https://www.dbpro.app/advent-of-sql">Advent of SQL</a>
+			</td>
+   		<td>24 SQL puzzles, one a day until Christmas.</td>
+			<td>1st Dec</td>
+			<td>24th Dec</td>
+			<td>---</td>
+		</tr>
     <tr>
 			<td><a href="https://www.adventofcraft.com/">Advent of Craft</a></td>
 			<td>One challenge a day. You’ll read unfamiliar code, protect changes with tests, simplify systems, and examine their resource use.</td>
