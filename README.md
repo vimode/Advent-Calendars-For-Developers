@@ -412,7 +412,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
       <th>Archives</th>
     </tr>
   </thead>
-  <tbody>
+  <tbody> 		<tr> 			<td><a href="https://aremysitesup.com/advent">Are My Sites Up? Web Advent Calendar 2026</a></td> 			<td>A 24-day web Advent calendar with short daily missions, free tools, and software giveaways from across the web ecosystem.</td> 			<td>1st Dec</td> 			<td>24th Dec</td> 			<td>-</td> 		</tr>
     <tr>
       <td>
 	  		<a href="https://www.htmhell.dev/adventcalendar/">HTMLHell</a>
