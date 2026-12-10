@@ -908,4 +908,13 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>24th Dec</td>
 			<td> --- </td>
 		</tr>
+<tr>
+			<td>
+				<a href="https://eigenorbit.com/advent/">Quantum Advent</a>
+			</td>
+			<td> A short quantum computing lecture every day, 3 to 5 minutes each, with a quiz question and a fact of the day. Each lecture is free on its day with a free account.</td>
+			<td>1st Dec</td>
+			<td>31st Dec</td>
+			<td> --- </td>
+		</tr>
 		</table>
