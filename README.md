@@ -396,6 +396,13 @@ Feel free to submit a pull request to add additional Advent calendars that would
 			<td>24th Dec</td>
 			<td>--</td>
 		</tr>
+		<tr>
+			<td><a href="https://github.com/connabyss/trawl/tree/main/advent">Twelve Days of Unsolved</a></td>
+			<td>Twelve integer-sequence puzzles from the OEIS, solved in the small stack language Trawl. Days 1 to 10 have known answers that a robot checks; days 11 and 12 are numbers nobody has found yet, and day 12 is an open team hunt. People and AI agents welcome.</td>
+			<td>14th Dec</td>
+			<td>25th Dec</td>
+			<td>--</td>
+		</tr>
 
   </tbody>
 </table>
