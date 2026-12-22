@@ -685,7 +685,7 @@ Feel free to submit a pull request to add additional Advent calendars that would
     </tr> -->
     <tr>
       <td>
-	  		<a href=""https://adventar.org/calendars/12782">Accessibility Advent Calendar 2026</a>
+	  		<a href="https://adventar.org/calendars/12782">Accessibility Advent Calendar 2026</a>
 	  	</td>
       <td>A Japanese advent calendar for various accessibility, including web accessibility.</td>
       <td>1st Dec</td>
